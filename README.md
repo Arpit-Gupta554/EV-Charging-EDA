@@ -6,7 +6,7 @@ This project explores EV charging behaviour and charging infrastructure from the
 
 The analysis uses two separate datasets:
 
-- **EV Charging Transactions:** Kaggle dataset containing EV charging session records.
+- **EV Charging Transactions:** IEEE PES Data Sharing — Electric Vehicle Charging Transactions.
 - **EV Charging Infrastructure:** OpenStreetMap-based dataset containing charging station information across India.
 
 The objective is to identify charging demand patterns, energy consumption trends, geographical infrastructure distribution, operator representation, and charging capacity to derive business insights for operational planning and infrastructure expansion.
