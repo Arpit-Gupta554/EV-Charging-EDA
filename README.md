@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores EV charging behaviour and charging infrastructure from the perspective of a hypothetical EV charging network operator.
+This project explores EV charging behaviour and charging infrastructure from the perspective of a EV charging network operator.
 
 The analysis uses two separate datasets:
 
